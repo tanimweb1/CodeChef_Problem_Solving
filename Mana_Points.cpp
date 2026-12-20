@@ -4,21 +4,23 @@ int main(){
 int t;
 cin>>t;
 while(t--){
-int a,b;
-cin>>a>>b;
-int ans;
-if(b>a){
-    ans = b/a;
-    cout<<ans<<endl;
-}else{
+int x,y;
+cin>>x>>y;
+
+if(x==y){
+    cout<<1<<endl;
+}
+else if(x>y){
     cout<<0<<endl;
 }
+else if(y>x){
+    cout<<y/x<<endl;
+}
+
 
 
 
 }
-
-
 
 
 
